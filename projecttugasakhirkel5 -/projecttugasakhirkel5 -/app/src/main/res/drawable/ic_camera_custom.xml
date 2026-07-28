@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Bagian Atas Kamera (Tombol/Shutter) -->
+    <path
+        android:fillColor="#0055D4"
+        android:pathData="M35,15h30c2.76,0 5,2.24 5,5v5h-40v-5c0,-2.76 2.24,-5 5,-5z" />
+
+    <!-- Badan Utama Kamera -->
+    <path
+        android:fillColor="#0055D4"
+        android:pathData="M15,25h70c5.52,0 10,4.48 10,10v45c0,5.52 -4.48,10 -10,10h-70c-5.52,0 -10,-4.48 -10,-10v-45c0,-5.52 4.48,-10 10,-10z" />
+
+    <!-- Lensa (Lingkaran Putih Besar) -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="8"
+        android:pathData="M50,57.5m-20,0a20,20 0 1,1 40,0a20,20 0 1,1 -40,0" />
+
+    <!-- Lampu Kilat / Indikator (Lingkaran Putih Kecil) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M75,42m-4,0a4,4 0 1,1 8,0a4,4 0 1,1 -8,0" />
+
+</vector>

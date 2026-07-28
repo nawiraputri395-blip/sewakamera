@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Sewa Kamera</string>
+    <string name="camera_icon_desc">Logo Sewa Kamera</string>
+    <string name="title_sewa_kamera">Sewa Kamera</string>
+    <string name="subtitle_sewa_kamera">Solusi Rental Kamera Terpercaya</string>
+    <string name="footer_professional">PROFESSIONAL EQUIPMENT RENTAL</string>
+    <string name="copyright_text">© 2024 Sewa Kamera Admin Ecosystem</string>
+    <string name="nav_sewa">Sewa</string>
+</resources>
